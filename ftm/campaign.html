@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campaign Performance - Marketing Analytics Dashboard</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <h1>Marketing Analytics Dashboard</h1>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="traffic.html">Traffic Analytics</a></li>
+            <li><a href="reports.html">Reports</a></li>
+            <li><a href="profile.html">User Profile</a></li>
+        </ul>
+    </nav>
+    <main>
+        <section>
+            <h2>Campaign Performance</h2>
+            <div class="dashboard-grid">
+                <div class="card">
+                    <h3>Active Campaigns</h3>
+                    <p>25</p>
+                </div>
+                <div class="card">
+                    <h3>Campaign ROI</h3>
+                    <canvas id="roiChart" width="300" height="200"></canvas>
+                </div>
+                <div class="card">
+                    <h3>Click-Through Rate Over Time</h3>
+                    <canvas id="ctrChart" width="300" height="200"></canvas>
+                </div>
+                <div class="card">
+                    <h3>Budget Spent</h3>
+                    <p>$22,500</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script>
+        // ROI Bar Chart
+        const roiCtx = document.getElementById('roiChart').getContext('2d');
+        new Chart(roiCtx, {
+            type: 'bar',
+            data: {
+                labels: ['Campaign A', 'Campaign B', 'Campaign C', 'Campaign D'],
+                datasets: [{
+                    label: 'ROI (%)',
+                    data: [135, 110, 165, 125],
+                    backgroundColor: 'rgba(75, 192, 192, 0.2)',
+                    borderColor: 'rgba(75, 192, 192, 1)',
+                    borderWidth: 1
+                }]
+            },
+            options: {
+                responsive: true,
+                scales: {
+                    y: {
+                        beginAtZero: true
+                    }
+                }
+            }
+        });
+
+        // CTR Line Chart
+        const ctrCtx = document.getElementById('ctrChart').getContext('2d');
+        new Chart(ctrCtx, {
+            type: 'line',
+            data: {
+                labels: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun'],
+                datasets: [{
+                    label: 'CTR (%)',
+                    data: [3.2, 3.8, 4.5, 5.0, 4.9, 5.3],
+                    fill: false,
+                    borderColor: 'rgba(153, 102, 255, 1)',
+                    tension: 0.1
+                }]
+            },
+            options: {
+                responsive: true,
+                scales: {
+                    y: {
+                        beginAtZero: true
+                    }
+                }
+            }
+        });
+    </script>
+    <footer>
+        <p>&copy; 2025 Marketing Analytics Dashboard</p>
+    </footer>
+</body>
+</html>

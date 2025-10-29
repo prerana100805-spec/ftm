@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Traffic Analytics - Marketing Analytics Dashboard</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <h1>Marketing Analytics Dashboard</h1>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="campaign.html">Campaign Performance</a></li>
+            <li><a href="reports.html">Reports</a></li>
+            <li><a href="profile.html">User Profile</a></li>
+        </ul>
+    </nav>
+    <main>
+        <section>
+            <h2>Traffic Analytics</h2>
+            <div class="dashboard-grid">
+                <div class="card">
+                    <h3>Total Visitors</h3>
+                    <canvas id="visitorsChart" width="300" height="200"></canvas>
+                </div>
+                <div class="card">
+                    <h3>Unique Visitors</h3>
+                    <p>45,000</p>
+                </div>
+                <div class="card">
+                    <h3>Traffic Sources</h3>
+                    <canvas id="sourcesChart" width="300" height="200"></canvas>
+                </div>
+                <div class="card">
+                    <h3>Bounce Rate</h3>
+                    <p>45%</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script>
+        // Visitors Bar Chart
+        const visitorsCtx = document.getElementById('visitorsChart').getContext('2d');
+        new Chart(visitorsCtx, {
+            type: 'bar',
+            data: {
+                labels: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun'],
+                datasets: [{
+                    label: 'Total Visitors',
+                    data: [65000, 72000, 68000, 75000, 80000, 78000],
+                    backgroundColor: 'rgba(54, 162, 235, 0.2)',
+                    borderColor: 'rgba(54, 162, 235, 1)',
+                    borderWidth: 1
+                }]
+            },
+            options: {
+                responsive: true,
+                scales: {
+                    y: {
+                        beginAtZero: true
+                    }
+                }
+            }
+        });
+
+        // Traffic Sources Pie Chart
+        const sourcesCtx = document.getElementById('sourcesChart').getContext('2d');
+        new Chart(sourcesCtx, {
+            type: 'pie',
+            data: {
+                labels: ['Organic Search', 'Direct', 'Social Media', 'Referral', 'Email'],
+                datasets: [{
+                    label: 'Traffic Sources',
+                    data: [35, 28, 21, 7, 7],
+                    backgroundColor: [
+                        'rgba(255, 99, 132, 0.2)',
+                        'rgba(54, 162, 235, 0.2)',
+                        'rgba(255, 205, 86, 0.2)',
+                        'rgba(75, 192, 192, 0.2)',
+                        'rgba(153, 102, 255, 0.2)'
+                    ],
+                    borderColor: [
+                        'rgba(255, 99, 132, 1)',
+                        'rgba(54, 162, 235, 1)',
+                        'rgba(255, 205, 86, 1)',
+                        'rgba(75, 192, 192, 1)',
+                        'rgba(153, 102, 255, 1)'
+                    ],
+                    borderWidth: 1
+                }]
+            },
+            options: {
+                responsive: true
+            }
+        });
+    </script>
+    <footer>
+        <p>&copy; 2025 Marketing Analytics Dashboard</p>
+    </footer>
+</body>
+</html>

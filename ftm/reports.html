@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reports - Marketing Analytics Dashboard</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <h1>Marketing Analytics Dashboard</h1>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="campaign.html">Campaign Performance</a></li>
+            <li><a href="traffic.html">Traffic Analytics</a></li>
+            <li><a href="profile.html">User Profile</a></li>
+        </ul>
+    </nav>
+    <main>
+        <section>
+            <h2>Reports</h2>
+            <div class="dashboard-grid">
+                <div class="card">
+                    <h3>Campaign Performance Table</h3>
+                    <table id="campaignTable">
+                        <thead>
+                            <tr>
+                                <th>Campaign</th>
+                                <th>ROI (%)</th>
+                                <th>CTR (%)</th>
+                                <th>Budget Spent ($)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Campaign A</td>
+                                <td>120</td>
+                                <td>3.5</td>
+                                <td>5000</td>
+                            </tr>
+                            <tr>
+                                <td>Campaign B</td>
+                                <td>95</td>
+                                <td>2.8</td>
+                                <td>4000</td>
+                            </tr>
+                            <tr>
+                                <td>Campaign C</td>
+                                <td>150</td>
+                                <td>4.2</td>
+                                <td>6000</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="card">
+                    <h3>Traffic Sources Table</h3>
+                    <table id="trafficTable">
+                        <thead>
+                            <tr>
+                                <th>Source</th>
+                                <th>Visitors</th>
+                                <th>Percentage (%)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Organic Search</td>
+                                <td>35000</td>
+                                <td>35</td>
+                            </tr>
+                            <tr>
+                                <td>Direct</td>
+                                <td>28000</td>
+                                <td>28</td>
+                            </tr>
+                            <tr>
+                                <td>Social Media</td>
+                                <td>21000</td>
+                                <td>21</td>
+                            </tr>
+                            <tr>
+                                <td>Referral</td>
+                                <td>7000</td>
+                                <td>7</td>
+                            </tr>
+                            <tr>
+                                <td>Email</td>
+                                <td>7000</td>
+                                <td>7</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="card">
+                    <h3>Monthly Report</h3>
+                    <p><a href="#" onclick="alert('Download PDF')">Download PDF</a></p>
+                </div>
+                <div class="card">
+                    <h3>Custom Report</h3>
+                    <p><a href="#" onclick="alert('Generate Report')">Generate Report</a></p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script>
+        // Optional: Add interactivity to tables, e.g., sorting
+        // For now, tables are static with sample data
+    </script>
+    <footer>
+        <p>&copy; 2025 Marketing Analytics Dashboard</p>
+    </footer>
+</body>
+</html>
